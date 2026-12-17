@@ -1,0 +1,13 @@
+#pragma once
+
+#include <cstdint>
+
+namespace fall_model {
+constexpr int sample_count = 2000;
+constexpr int axis_count = 6;
+using Window = int16_t[sample_count][axis_count];
+
+// MPU6050 register samples, ±8 g and ±500 degrees/s, in ax..gz order.
+// One caller at a time. A window is a self-contained inference request.
+bool predict(const Window &samples);
+}

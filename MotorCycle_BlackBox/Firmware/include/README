@@ -1,0 +1,11 @@
+Thư mục này chứa các tệp tiêu đề dùng chung của firmware.
+
+- config.h khai báo chân kết nối, chu kỳ lấy mẫu và các ngưỡng thời gian.
+- gps.h và mpu6050.h khai báo giao diện xử lý dữ liệu GPS và IMU.
+- shared.h và tasks.h khai báo kiểu dữ liệu dùng chung và điểm vào các tác vụ.
+
+Ví dụ, ../src/main.cpp dùng #include "config.h" để lấy cấu hình phần cứng.
+Tệp tiêu đề của mô hình RF100 được sinh tại ../model/generated/.
+
+Tài liệu GCC về tệp tiêu đề và chỉ thị #include
+https://gcc.gnu.org/onlinedocs/cpp/Header-Files.html

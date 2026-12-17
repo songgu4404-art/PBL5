@@ -1,0 +1,6 @@
+Thư mục dành cho kiểm thử firmware bằng PlatformIO Test Runner.
+Hiện thư mục chỉ chứa README. Công cụ đối chiếu Python và C++ của RF100
+nằm tại ../model/tools/check_model.py, xem hướng dẫn trong ../model/README.md.
+
+Tài liệu kiểm thử đơn vị của PlatformIO
+https://docs.platformio.org/en/latest/advanced/unit-testing/index.html

@@ -1,0 +1,8 @@
+.pio/
+.vscode/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+Firmware/include/sms_local.h
+.env

@@ -1,0 +1,10 @@
+Thư mục dành cho thư viện riêng của firmware. Hiện thư mục chỉ chứa README.
+Các thư viện của nền tảng Arduino được PlatformIO cung cấp qua cấu hình dự án.
+Mã RF100 sinh cho dự án nằm tại ../model/generated/.
+
+Khi bổ sung thư viện riêng, đặt từng thư viện trong một thư mục con có
+mã nguồn và tệp tiêu đề. Có thể dùng library.json để khai báo cấu hình
+biên dịch và các phụ thuộc.
+
+Tài liệu cấu hình thư viện của PlatformIO
+https://docs.platformio.org/page/librarymanager/config.html

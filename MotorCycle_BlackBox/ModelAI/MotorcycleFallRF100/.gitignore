@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+results/*
+!results/LATEST_RUN.txt
+!results/RUN_20261118_003607_774403/
+results/RUN_20261118_003607_774403/*
+!results/RUN_20261118_003607_774403/deployment/
+new_predictions/
